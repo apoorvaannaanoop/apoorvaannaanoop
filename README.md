@@ -4,5 +4,4 @@
 ![Contributor Badge](gssoc-badge-role_contributor.png)
 
 ### My SWOC Badge
-![Contributor Badge](swoc-season7-badge-apoorvaannaanoop.png)
-
+![SWOC Season 7 Badge](./swoc-season7-badge-apoorvaannaanoop.png)
